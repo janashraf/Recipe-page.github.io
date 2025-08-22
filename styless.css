@@ -1,0 +1,140 @@
+:root{
+    --White: hsl(0, 0%, 100%) ;
+    --Stone-100: hsl(30, 54%, 90%) ;
+    --Stone-150: hsl(30, 18%, 87%) ;
+    ---Stone-600: hsl(30, 10%, 34%) ;
+    --Stone-900: hsl(24, 5%, 18%) ;
+    --Brown-800: hsl(14, 45%, 36%) ;
+    --Rose-800: hsl(332, 51%, 32%) ;
+    --Rose-50: hsl(330, 100%, 98%);
+}
+
+@font-face {
+    font-family: 'outfit';
+    src: url('./fonts/outfit/Outfit-VariableFont_wght.ttf');
+    font-weight: 100 900;
+}
+@font-face {
+    font-family: 'young-serif';
+    src: url('./fonts/young-serif/YoungSerif-Regular.ttf');
+    font-weight: 400;
+}
+
+body{
+    background: var(--Stone-100);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+h1 {
+    font-family: 'young-serif', serif;
+    color: var(--Stone-900);
+}
+h2{
+    font-family: 'young-serif', sans-serif;
+    font-weight: 400;
+    color: var(--Brown-800);
+    margin-bottom: 10px;
+}
+h3{
+    font-family: 'outfit', sans-serif;
+    font-weight: 600;
+    color: var(--Rose-800);
+    margin-bottom: 10px;
+}
+p{
+    font-family: 'outfit', sans-serif;
+    font-weight: 400;
+    color: var(---Stone-600);
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+ul,ol{
+    font-family: 'outfit', sans-serif;
+    color: var(---Stone-600);
+    font-weight: 400;
+    padding: 0 1.4rem;
+}
+li{
+    margin-bottom: 8px;
+    padding-left: 20px;
+}
+li::marker{
+    color: var(--Brown-800);
+    font-weight: bold;
+    
+}
+.time  li::marker {
+    color: var(--Rose-800);
+}
+
+img{
+    width: 100%;
+    border-radius: 10px;
+}
+span{
+    font-weight: bold;
+}
+table{
+    width: 100%;  
+}
+td{
+    text-align: left;
+    padding: 10px;
+    font-family: 'outfit', sans-serif;
+    color: var(---Stone-600);
+    font-weight: 400;
+    border-bottom: 1px solid var(--Stone-150);
+}
+.nutrition-table tr:last-child td {
+    border-bottom: none;
+}
+.nutrition-table td:last-child{
+    color: var(--Brown-800);
+    font-weight: bold;
+}
+
+.line{
+    width: 100%;
+    height: 1px;
+    background-color: var(--Stone-150);
+    margin: 20px 0;
+}
+.container {
+    max-width: 46rem;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: var(--White);
+    padding: 2.5rem;
+    border-radius: 10px;
+
+}
+
+.time{
+    background-color: var(--Rose-50);
+    padding: 1.25rem;
+    border-radius: 10px;
+}
+
+@media screen  and (max-width: 600px) {
+    body{
+        padding: 0rem;
+        margin: 0rem;
+    }
+    .container {
+        padding: 0rem;
+        margin: 0;
+        border-radius: 0;
+    }
+    img{
+        border-radius: 0;
+    }
+    main{
+        padding: 1rem;
+    }
+}
+
